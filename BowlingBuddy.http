@@ -1,0 +1,6 @@
+@BowlingBuddy_HostAddress = http://localhost:5098
+
+GET {{BowlingBuddy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
